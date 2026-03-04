@@ -1,12 +1,12 @@
 {
-  "name": "@waldzellai/metagames-mcp",
+  "name": "@iflow-mcp/waldzellai-waldzell-metagames-server",
   "version": "2.0.0",
   "description": "MCP server providing game-theoretic workflows and problem-solving frameworks for software development, project management, and operations research",
   "type": "module",
   "module": "./src/index.ts",
   "main": "./.smithery/index.cjs",
   "bin": {
-    "waldzell-metagames": "./.smithery/index.cjs"
+    "waldzell-metagames": "./bin.js"
   },
   "scripts": {
     "build": "npx @smithery/cli build src/index.ts",
@@ -46,6 +46,7 @@
   "homepage": "https://github.com/waldzell/metagames-mcp-server#readme",
   "files": [
     "dist/",
+    "bin.js",
     ".smithery/",
     "src/",
     "README.md",
